@@ -17,4 +17,4 @@ const a = {
 
 const aa = attachLog(a, 30);
 
-const aaa = consumeAge(aa);
+consumeAge(aa);
